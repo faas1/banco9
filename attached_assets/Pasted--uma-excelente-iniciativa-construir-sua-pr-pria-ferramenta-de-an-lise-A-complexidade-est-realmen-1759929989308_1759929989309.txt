@@ -1,0 +1,109 @@
+É uma excelente iniciativa construir sua própria ferramenta de análise\! A complexidade está realmente em traduzir os dados da API (como o Pluggy.ai) em uma lógica de cálculo robusta.
+
+O principal desafio é entender o **sistema de sinais (positivo/negativo)**, que indica se o valor **aumenta ou diminui sua dívida** (no caso do cartão de crédito) ou **aumenta ou diminui seu saldo** (no caso da conta corrente).
+
+Abaixo está um documento detalhado sobre a lógica necessária para analisar faturas de cartão de crédito e contas, focando na interpretação dos sinais e no cálculo correto das projeções.
+
+-----
+
+## Documento de Lógica e Cálculo para Faturas (Pluggy.ai)
+
+### 1\. Entendendo os Sinais da Transação
+
+Em APIs financeiras, como o Pluggy.ai, o sinal de um valor não é apenas matemático; ele é **contextual**. Para o **Cartão de Crédito**, o sinal reflete o impacto na sua *dívida* (fatura).
+
+| Sinal na API | Descrição | Impacto na **Dívida/Fatura do Cartão** | Exemplos de Categoria |
+| :--- | :--- | :--- | :--- |
+| **Positivo (R$ X,XX)** | Uma **despesa** ou compra. | **Aumenta a Dívida (A Pagar)** | Groceries, Shopping, Eating Out, Assinaturas. |
+| **Negativo (-R$ X,XX)** | Um **crédito** ou pagamento. | **Diminui a Dívida (Obrigação de Pagar)** | Pagamento Recebido, Estorno de Compra, Reversão. |
+
+Para a **Conta Corrente/Conta Nu**, o sinal reflete o impacto no seu *saldo*.
+
+| Sinal na API | Descrição | Impacto no **Saldo da Conta** | Exemplos de Categoria |
+| :--- | :--- | :--- | :--- |
+| **Positivo (R$ X,XX)** | Um **crédito** (entrada de dinheiro). | **Aumenta o Saldo** | Salário, PIX Recebido, Transferência Recebida. |
+| **Negativo (-R$ X,XX)** | Um **débito** (saída de dinheiro). | **Diminui o Saldo** | Saque, Transferência/PIX Enviado, Débito Automático. |
+
+-----
+
+### 2\. Estrutura de Dados e Pré-Processamento
+
+Sua primeira etapa no Replit deve ser estruturar os dados para que a lógica de cálculo funcione.
+
+1.  **Extração:** Converta a lista de transações em uma lista de objetos (ou um *array* de dicionários, dependendo da linguagem) contendo as chaves: `data`, `descricao`, `categoria`, e `valor`.
+2.  **Conversão de Valor:** Garanta que todos os campos `valor` sejam convertidos para um tipo numérico (float/decimal), **mantendo o sinal** fornecido.
+
+Exemplo de estrutura de dado:
+
+```json
+{
+  "data": "24/09/2025",
+  "descricao": "Mercadolivre*3produtos",
+  "categoria": "Online shopping",
+  "valor": 75.38  // Positivo, pois é uma despesa que aumenta a fatura
+}
+```
+
+-----
+
+### 3\. Lógica para Análise da Fatura Atual (Setembro/2025)
+
+A fatura atual é simplesmente a **soma de todos os valores na lista de transações** desde a data de fechamento/vencimento da fatura anterior.
+
+**Cálculo da Fatura Atual:**
+
+1.  Selecione todas as transações (positivas e negativas) dentro do período da fatura atual (no seu caso, de 16/09/2025 até 24/09/2025, pois o próximo pagamento foi 15/09/2025).
+2.  **Some os valores (sinalizado):**
+    $$\text{Fatura Atual (R\$)} = \sum (\text{Valor de todas as Transações no Período da Fatura})$$
+
+**Exemplo com seus dados recentes:**
+$$\text{R\$ 75,38} + \text{R\$ 17,99} + \text{R\$ 5.200,01} (\text{que é o saldo da fatura anterior que veio para esta}) = \text{R\$ 5.292,38}$$
+
+*Note: O valor de R$ 5.292,38 que você forneceu já é o **saldo líquido** das despesas (positivas) e créditos (negativos) da fatura em aberto.*
+
+-----
+
+### 4\. Lógica para Análise e Projeção de Faturas Futuras
+
+Esta é a parte mais complexa e onde a lógica de parcelamento é crucial.
+
+#### 4.1. Identificação de Recorrência
+
+Você deve usar uma função para analisar o campo `descricao` e identificar o padrão de parcelamento **"X/Y"**.
+
+**Regra de Lógica:**
+
+  * **Identificar:** Procure a substring que representa a parcela atual e o total de parcelas (ex: `4/10`, `3/3`, `2/6`).
+  * **Extrair:** Use expressões regulares ou manipulação de strings para extrair:
+      * $X$ = Parcela Atual (ex: 4)
+      * $Y$ = Total de Parcelas (ex: 10)
+  * **Calcular Parcelas Restantes:**
+    $$\text{Parcelas Restantes} = Y - X$$
+
+#### 4.2. Projeção Mensal (Parcelamentos)
+
+Para o próximo mês ($M+1$), inclua todas as transações onde a **Parcela Atual (X)** é menor que o **Total de Parcelas (Y)**, e atualize a parcela para $X+1$.
+
+**Algoritmo de Projeção:**
+
+1.  Crie uma lista de projeção para o mês $M+1$.
+2.  **Itere** sobre *todas* as transações da sua lista histórica (não apenas as do mês atual).
+3.  Para cada transação que contenha o padrão "X/Y":
+      * Se $X < Y$:
+          * Adicione o valor da transação (R$ valor) à projeção de $M+1$.
+          * A parcela futura será $(X+1)/Y$.
+          * **ATENÇÃO:** Para compras como `Mercadolivre*5produto 9/10`, o valor deve ser incluído na fatura $M+1$ (o mês da parcela 10/10), e então essa recorrência se encerra.
+4.  Para transações fixas em dólar (Ex: `Cursor, Ai Powered Ide US$ 20,00`), adicione a conversão para Real (R$) + IOF na projeção de $M+1$.
+
+**Fórmula de Projeção:**
+$$\text{Projeção M+1 (R\$)} = \sum (\text{Valor das parcelas restantes} + \text{Valor das Assinaturas Fixas})$$
+
+### Resumo para Implementação no Replit
+
+Para evitar a falha lógica, certifique-se de que sua função de cálculo faça o seguinte:
+
+1.  **Trate o Sinal:** O sinal negativo (–) significa **crédito/estorno/pagamento** no cartão. *Sempre* subtraia do total da fatura.
+2.  **Use Expressão Regular:** Implemente uma boa expressão regular para capturar os padrões de parcela, como `\s(\d+)/(\d+)` (procurando um número seguido por barra, seguido por outro número).
+3.  **Itere no Histórico:** Para a projeção futura, você precisa analisar *todo* o seu histórico de transações para pegar parcelas antigas que ainda estão rodando.
+
+Ao focar nessa lógica de tratamento de sinais e na identificação de parcelas restantes, sua ferramenta no Replit deve funcionar perfeitamente.

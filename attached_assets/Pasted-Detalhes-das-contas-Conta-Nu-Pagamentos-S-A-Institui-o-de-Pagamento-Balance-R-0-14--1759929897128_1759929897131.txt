@@ -1,0 +1,1744 @@
+Detalhes das contas
+Conta
+
+Nu Pagamentos S.A. - Instituição de Pagamento
+
+Balance
+
+R$ 0,14
+
+Mostrar Transações
+Cartão de crédito
+
+gold
+
+Balance
+
+R$ 5.292,38
+
+Limite disponível
+
+R$ 6.257,62
+
+Data de vencimento
+
+18/09/2025
+
+Ocultar Transações
+Data	Descrição	Categoria	Valor
+24/09/2025	
+Mercadolivre*3produtos
+Online shopping
+R$ 75,38
+24/09/2025	
+Mercadolivre*3produto
+Houseware
+R$ 17,99
+15/09/2025	
+Pagamento recebido
+Credit card payment
+-R$ 3.459,16
+13/09/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 207,60
+13/09/2025	
+Parada do Cafe
+Eating out
+R$ 6,00
+12/09/2025	
+Paygo*Ligeirinho Salga
+Eating out
+R$ 40,00
+12/09/2025	
+Mercadolivre*5produto 9/10
+Shopping
+R$ 290,90
+12/09/2025	
+Mp *Aukimiacentro 3/3
+Shopping
+R$ 234,66
+12/09/2025	
+Htm *Tax 2/12
+Services
+R$ 32,55
+12/09/2025	
+Drogaria Araujo 2/6
+Pharmacy
+R$ 67,99
+12/09/2025	
+Amazon 2/3
+Bookstore
+R$ 31,33
+12/09/2025	
+Mercado*Mercadolivre 3/6
+Groceries
+R$ 29,66
+12/09/2025	
+Mercadolivre*Lucashome 2/8
+Online shopping
+R$ 186,99
+12/09/2025	
+Shopee *Louisbr 3/3
+Online shopping
+R$ 12,07
+12/09/2025	
+Mercadolivre*Luizfeli 5/10
+Online shopping
+R$ 130,89
+12/09/2025	
+Shopee *Encantosconfor 3/10
+Online shopping
+R$ 62,86
+12/09/2025	
+Propig *Baterias Evang 7/10
+Automotive
+R$ 49,00
+12/09/2025	
+Shopee *Binshopebr 3/3
+Online shopping
+R$ 29,27
+09/09/2025	
+Amazon 1/3
+Bookstore
+R$ 31,33
+08/09/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 3,93
+07/09/2025	
+Cursor, Ai Powered Ide
+Education
+US$ 20,00
+31/08/2025	
+Ifd*Wfc Servicos Multi
+Food delivery
+R$ 78,89
+28/08/2025	
+Htm *Tax 1/12
+Services
+R$ 32,55
+25/08/2025	
+Mercadolivre*Lucashome 1/8
+Houseware
+R$ 187,06
+23/08/2025	
+Ifd*Cafe Respachu
+Eating out
+R$ 44,88
+21/08/2025	
+Drogaria Araujo 1/6
+Pharmacy
+R$ 68,01
+19/08/2025	
+Ifd*Tropeiro do Zeze L
+Food delivery
+R$ 37,49
+16/08/2025	
+Leniciadasilvafer
+Groceries
+R$ 25,00
+16/08/2025	
+Emporio Boutique dos P
+Groceries
+R$ 13,98
+15/08/2025	
+Pizzaria 4 Sabores
+Eating out
+R$ 55,90
+15/08/2025	
+Pagamento recebido
+Credit card payment
+-R$ 2.916,16
+14/08/2025	
+Mws Estacionamentos
+Parking
+R$ 20,00
+14/08/2025	
+Drogarias Pacheco
+Pharmacy
+R$ 19,98
+14/08/2025	
+Petz Digital
+Pet supplies and vet
+R$ 29,99
+12/08/2025	
+Jambeiro Cafeteria e A
+Groceries
+R$ 237,90
+12/08/2025	
+Posto Batistao Limitad
+Gas stations
+R$ 150,00
+12/08/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 3,98
+12/08/2025	
+Mercadolivre*5produto 8/10
+Shopping
+R$ 290,90
+12/08/2025	
+Mp *Aukimiacentro 2/3
+Shopping
+R$ 234,66
+12/08/2025	
+Pague Menos 3/3
+Pharmacy
+R$ 63,66
+12/08/2025	
+Drogaria Araujo 4/4
+Pharmacy
+R$ 12,91
+12/08/2025	
+Farmacias Pa*355 5/5
+Pharmacy
+R$ 70,17
+12/08/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 121,39
+12/08/2025	
+Shopee *Louisbr 2/3
+Online shopping
+R$ 12,07
+12/08/2025	
+Shopee *Encantosconfor 2/10
+Online shopping
+R$ 62,86
+12/08/2025	
+Zeenow 3/3
+Transfers
+R$ 22,32
+12/08/2025	
+Propig *Baterias Evang 6/10
+Automotive
+R$ 49,00
+12/08/2025	
+42.212.251 DANIELA BASTOS SANTOS 3/3
+Transfers
+R$ 131,60
+12/08/2025	
+Shopee *Petpremier 5/5
+Online shopping
+R$ 64,15
+12/08/2025	
+Mercadolivre*2produto 10/10
+Shopping
+R$ 503,60
+12/08/2025	
+Mercadolivre*Luizfeli 4/10
+Telecommunications
+R$ 130,89
+12/08/2025	
+Airbnb Pagam*Airbnb * 5/5
+Accomodation
+R$ 302,15
+12/08/2025	
+Mercado*Mercadolivre 2/6
+Pet supplies and vet
+R$ 29,66
+12/08/2025	
+Shopee *Binshopebr 2/3
+Online shopping
+R$ 29,27
+12/08/2025	
+Mercadopago *Rosariot 2/2
+Telecommunications
+R$ 30,67
+12/08/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 30,46
+07/08/2025	
+Cursor, Ai Powered Ide
+Education
+US$ 20,00
+03/08/2025	
+Ifd*Sm Delivery
+Food delivery
+R$ 91,87
+01/08/2025	
+Ligeirinho Salgados Ex
+Eating out
+R$ 32,00
+28/07/2025	
+Ifd*40091029 Debora Lu
+Groceries
+R$ 30,99
+26/07/2025	
+Mercado*Mercadolivre 1/6
+Pet supplies and vet
+R$ 29,68
+23/07/2025	
+Shopee*Shopee*Fullstor
+Electronics
+R$ 42,18
+21/07/2025	
+Shopee *Encantosconfor 1/10
+Clothing
+R$ 62,88
+20/07/2025	
+Shopee *Binshopebr 1/3
+Online shopping
+R$ 29,29
+19/07/2025	
+Mercadopago *Doracifr
+Clothing
+R$ 24,90
+16/07/2025	
+Shopee *Louisbr 1/3
+Shopping
+R$ 12,08
+15/07/2025	
+Pagamento recebido
+Credit card payment
+-R$ 3.046,55
+15/07/2025	
+Mercadopago *Rosariot 1/2
+Telecommunications
+R$ 30,67
+15/07/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 3,91
+14/07/2025	
+Mp *Aukimiacentro 1/3
+Shopping
+R$ 234,68
+14/07/2025	
+Cursor, Ai Powered Ide
+Education
+US$ 20,00
+12/07/2025	
+Posto Batistao Limitad
+Gas stations
+R$ 150,00
+12/07/2025	
+Mercadolivre*5produto 7/10
+Shopping
+R$ 290,90
+12/07/2025	
+Drogaria Araujo 3/4
+Pharmacy
+R$ 12,91
+12/07/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 24,81
+12/07/2025	
+Farmacias Pa*355 4/5
+Pharmacy
+R$ 70,17
+12/07/2025	
+Igreja Batis*Ingressos 3/3
+Income
+R$ 36,66
+12/07/2025	
+Drogaria Araujo 3/3
+Pharmacy
+R$ 17,48
+12/07/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 23,67
+12/07/2025	
+Mercadolivre*2produto 9/10
+Online shopping
+R$ 503,60
+12/07/2025	
+Mercadolivre*Luizfeli 3/10
+Online shopping
+R$ 130,89
+12/07/2025	
+Zeenow 2/3
+Transfers
+R$ 22,32
+12/07/2025	
+Propig *Baterias Evang 5/10
+Automotive
+R$ 49,00
+12/07/2025	
+Pagamento de pix
+Transfer - PIX
+R$ 131,60
+12/07/2025	
+Drogaria Araujo 6/6
+Pharmacy
+R$ 80,99
+12/07/2025	
+Shopee *Petpremier 4/5
+Online shopping
+R$ 64,15
+12/07/2025	
+Airbnb Pagam*Airbnb * 4/5
+Accomodation
+R$ 302,15
+12/07/2025	
+Drogaria Araujo 3/3
+Pharmacy
+R$ 24,39
+12/07/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 121,39
+12/07/2025	
+Pague Menos 2/3
+Pharmacy
+R$ 63,66
+12/07/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 30,46
+11/07/2025	
+Vanderliramosvaz
+Services
+R$ 24,20
+09/07/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 121,40
+08/07/2025	
+Ifd*Wfc Servicos Multi
+Food delivery
+R$ 91,89
+02/07/2025	
+Pague Menos 1/3
+Pharmacy
+R$ 63,66
+30/06/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 30,46
+20/06/2025	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+17/06/2025	
+Pagamento recebido
+Credit card payment
+-R$ 3.966,64
+14/06/2025	
+Ifd*Wfc Servicos Multi
+Food delivery
+R$ 90,89
+13/06/2025	
+Ifd*Big Foods Comercio
+Food delivery
+R$ 47,88
+12/06/2025	
+Park Confins
+Parking
+R$ 141,98
+12/06/2025	
+Mercadolivre*5produto 6/10
+Shopping
+R$ 290,90
+12/06/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 88,32
+12/06/2025	
+Mercadolivre*5produto 6/6
+Online shopping
+R$ 88,88
+12/06/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 24,81
+12/06/2025	
+Farmacias Pa*355 3/5
+Pharmacy
+R$ 70,17
+12/06/2025	
+Igreja Batis*Ingressos 2/3
+Income
+R$ 36,66
+12/06/2025	
+Zeenow 3/3
+Transfers
+R$ 58,66
+12/06/2025	
+Mercadolivre*2produto 8/10
+Online shopping
+R$ 503,60
+12/06/2025	
+Mercadolivre*Luizfeli 2/10
+Online shopping
+R$ 130,89
+12/06/2025	
+Drogaria Araujo 5/6
+Pharmacy
+R$ 80,99
+12/06/2025	
+Shopee *Petpremier 3/5
+Online shopping
+R$ 64,15
+12/06/2025	
+Drogaria Araujo Sa Fil 2/2
+Pharmacy
+R$ 61,00
+12/06/2025	
+Propig *Baterias Evang 4/10
+Vehicle maintenance
+R$ 49,00
+12/06/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 104,29
+12/06/2025	
+Drogaria Araujo 2/3
+Pharmacy
+R$ 17,48
+12/06/2025	
+Brasilcertecbh 2/2
+Digital services
+R$ 83,50
+12/06/2025	
+Airbnb Pagam*Airbnb * 3/5
+Accomodation
+R$ 302,15
+12/06/2025	
+Super Mercadinhos Sao 2/2
+Groceries
+R$ 68,13
+12/06/2025	
+Drogaria Araujo 2/4
+Pharmacy
+R$ 12,91
+12/06/2025	
+Drogaria Araujo 2/3
+Pharmacy
+R$ 24,39
+12/06/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 23,67
+11/06/2025	
+Zeenow 1/3
+Clothing
+R$ 22,34
+10/06/2025	
+Gelatoegrano
+Shopping
+R$ 46,00
+10/06/2025	
+Jeri20group
+Clothing
+R$ 40,00
+10/06/2025	
+Lua Cheia
+Services
+R$ 48,36
+10/06/2025	
+Pagamento de pix
+Transfer - PIX
+R$ 131,60
+09/06/2025	
+Skinao dos Plasticos
+Groceries
+R$ 16,80
+08/06/2025	
+Pratinho da Madrugada
+Eating out
+R$ 39,00
+08/06/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 4,07
+07/06/2025	
+Cursor, Ai Powered Ide
+Education
+US$ 20,00
+06/06/2025	
+Super Mercadinhos Sao 1/2
+Groceries
+R$ 68,14
+06/06/2025	
+Edmilson Castanha
+Services
+R$ 18,00
+04/06/2025	
+Drogaria Araujo 1/4
+Pharmacy
+R$ 12,91
+04/06/2025	
+Drogaria Araujo 1/3
+Pharmacy
+R$ 24,39
+03/06/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 23,67
+02/06/2025	
+Supermercado Super Lun
+Groceries
+R$ 69,24
+31/05/2025	
+Ebn *Hostinger
+Electronics
+R$ 287,88
+29/05/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 24,81
+29/05/2025	
+Drogaria Araujo Sa Fil 1/2
+Pharmacy
+R$ 61,01
+27/05/2025	
+Ifd*Tropeiro do Zeze L
+Food delivery
+R$ 36,74
+25/05/2025	
+Igreja Batis*Ingressos 1/3
+Donations
+R$ 36,68
+22/05/2025	
+Ifd*Cake Flower
+Food delivery
+R$ 42,98
+22/05/2025	
+Drogaria Araujo 1/3
+Pharmacy
+R$ 17,48
+20/05/2025	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+18/05/2025	
+Ebn *Hostinger
+Electronics
+R$ 80,98
+17/05/2025	
+Ifd*Jb Naruto Oriental
+Food delivery
+R$ 37,16
+14/05/2025	
+Pizzaria 4 Sabores
+Eating out
+R$ 46,65
+13/05/2025	
+Drogaria Araujo
+Pharmacy
+R$ 5,99
+13/05/2025	
+Posto Pai Nosso
+Gas stations
+R$ 100,00
+13/05/2025	
+Bentos Barbearia
+Services
+R$ 85,00
+13/05/2025	
+Mercadolivre*Luizfeli 1/10
+Telecommunications
+R$ 130,89
+12/05/2025	
+Brasilcertecbh 1/2
+Digital services
+R$ 83,50
+12/05/2025	
+Pagamento recebido
+Credit card payment
+-R$ 4.150,88
+12/05/2025	
+Mercadolivre*5produto 5/10
+Shopping
+R$ 290,90
+12/05/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 88,32
+12/05/2025	
+Mercadolivre*5produto 5/6
+Online shopping
+R$ 88,88
+12/05/2025	
+Zeenow 3/3
+Transfers
+R$ 24,66
+12/05/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 184,69
+12/05/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 128,65
+12/05/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 104,29
+12/05/2025	
+Babita 1001 Festas 6/6
+Eating out
+R$ 52,74
+12/05/2025	
+Mercadolivre*2produto 7/10
+Online shopping
+R$ 503,60
+12/05/2025	
+Propig *Baterias Evang 3/10
+Automotive
+R$ 49,00
+12/05/2025	
+Amazon 3/3
+Bookstore
+R$ 61,87
+12/05/2025	
+Drogaria Araujo 4/6
+Pharmacy
+R$ 80,99
+12/05/2025	
+Shopee *Petpremier 2/5
+Online shopping
+R$ 64,15
+12/05/2025	
+Farmacias Pa*355 2/5
+Pharmacy
+R$ 70,17
+12/05/2025	
+Dma Distribuidora 3/3
+Groceries
+R$ 63,01
+12/05/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 25,31
+12/05/2025	
+Zeenow 2/3
+Clothing
+R$ 58,66
+12/05/2025	
+Airbnb Pagam*Airbnb * 2/5
+Accomodation
+R$ 302,15
+10/05/2025	
+Zeenow 1/3
+Clothing
+R$ 58,66
+30/04/2025	
+Airbnb Pagam*Airbnb * 1/5
+Accomodation
+R$ 302,15
+30/04/2025	
+Leitura Eldorado
+Bookstore
+R$ 42,30
+29/04/2025	
+Lojas Americanas
+Groceries
+R$ 25,00
+29/04/2025	
+Cineart Itau Power
+Cinema, theater and concerts
+R$ 48,00
+29/04/2025	
+Leitura Big Shopping
+Bookstore
+R$ 24,70
+28/04/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 104,29
+28/04/2025	
+Drogaria Araujo Sa Fil
+Pharmacy
+R$ 29,38
+28/04/2025	
+Sorveteria Sol e Neve
+Eating out
+R$ 15,24
+27/04/2025	
+Ifd*Wfc Servicos Multi
+Food delivery
+R$ 89,90
+26/04/2025	
+Ifd*Joao Paulo Maia Si
+Food delivery
+R$ 99,79
+25/04/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 1,02
+24/04/2025	
+Superprof* Superprof P
+Services
+R$ 30,03
+23/04/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 88,33
+22/04/2025	
+Raia3338
+Pharmacy
+R$ 36,65
+22/04/2025	
+Farmacias Pa*355 1/5
+Pharmacy
+R$ 70,20
+22/04/2025	
+Multstop
+Parking
+R$ 26,00
+22/04/2025	
+Metropole Lanches
+Eating out
+R$ 21,00
+20/04/2025	
+Super Nosso
+Groceries
+R$ 48,96
+20/04/2025	
+Padaria Baiuca
+Groceries
+R$ 16,33
+20/04/2025	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+19/04/2025	
+Raia3338
+Pharmacy
+R$ 4,50
+18/04/2025	
+Ifd*Debora Neto Gloria
+Food delivery
+R$ 155,30
+16/04/2025	
+Ifd*Sm Delivery
+Food delivery
+R$ 81,80
+16/04/2025	
+Pagamento recebido
+Credit card payment
+-R$ 3.462,80
+14/04/2025	
+Shopee *Petpremier 1/5
+Pharmacy
+R$ 64,18
+13/04/2025	
+Posto Parque Buritis
+Gas stations
+R$ 150,00
+13/04/2025	
+Mc Donalds - Arcos Dou
+Eating out
+R$ 26,00
+13/04/2025	
+Belvedere
+Eating out
+R$ 132,70
+12/04/2025	
+Mercadolivre*5produto 4/10
+Shopping
+R$ 290,90
+12/04/2025	
+Mercadolivre*5produto 4/6
+Online shopping
+R$ 88,88
+12/04/2025	
+Lojas Riachuelo 3/3
+Clothing
+R$ 16,66
+12/04/2025	
+Asaas*Defi Education - 10/10
+Transfers
+R$ 249,48
+12/04/2025	
+Pagamento de pix
+Transfer - PIX
+R$ 154,90
+12/04/2025	
+Amazon 2/2
+Bookstore
+R$ 65,45
+12/04/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 184,69
+12/04/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 128,65
+12/04/2025	
+Babita 1001 Festas 5/6
+Eating out
+R$ 52,74
+12/04/2025	
+Atacadao 672 3/3
+Groceries
+R$ 43,45
+12/04/2025	
+Mercadolivre*2produto 6/10
+Online shopping
+R$ 503,60
+12/04/2025	
+Propig *Baterias Evang 2/10
+Automotive
+R$ 49,00
+12/04/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 80,11
+12/04/2025	
+Drogaria Araujo 3/6
+Pharmacy
+R$ 80,99
+12/04/2025	
+Mp *Buser 4/4
+Bus tickets
+R$ 74,22
+12/04/2025	
+Amazon 2/3
+Bookstore
+R$ 61,87
+12/04/2025	
+Zeenow 2/3
+Clothing
+R$ 24,66
+12/04/2025	
+Dma Distribuidora 2/3
+Groceries
+R$ 63,01
+12/04/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 25,31
+08/04/2025	
+Zeenow 1/3
+Clothing
+R$ 24,66
+07/04/2025	
+Dma Distribuidora 1/3
+Groceries
+R$ 63,02
+06/04/2025	
+Ifood *Ifd*Isabella
+Groceries
+R$ 32,70
+06/04/2025	
+IOF de "Superprof* Superprof P"
+Tax on financial operations
+R$ 1,03
+05/04/2025	
+Ifd*Sm Delivery
+Food delivery
+R$ 82,80
+05/04/2025	
+Superprof* Superprof P
+Services
+R$ 30,52
+31/03/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 25,31
+28/03/2025	
+Padaria Baiuca
+Groceries
+R$ 16,50
+28/03/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 128,66
+28/03/2025	
+Posto Parque Buritis
+Gas stations
+R$ 150,00
+27/03/2025	
+Ifd*Joao Paulo Maia Si
+Food delivery
+R$ 87,89
+24/03/2025	
+Meu Prata Lj
+Groceries
+R$ 71,59
+22/03/2025	
+Baiano Lanches
+Eating out
+R$ 51,50
+21/03/2025	
+Amazon 1/3
+Bookstore
+R$ 61,87
+20/03/2025	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+19/03/2025	
+Metro
+Gas stations
+R$ 152,00
+19/03/2025	
+Propig *Baterias Evang 1/10
+Vehicle maintenance
+R$ 49,00
+18/03/2025	
+Amazon 1/2
+Bookstore
+R$ 65,45
+18/03/2025	
+Drogaria Araujo Sa Fil
+Pharmacy
+R$ 46,88
+18/03/2025	
+Lojas Americanas
+Groceries
+R$ 42,97
+18/03/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 184,69
+18/03/2025	
+Ninjadosplugins.Com
+Shopping
+R$ 97,00
+18/03/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 2,10
+17/03/2025	
+Olegario Park Estacion
+Parking
+R$ 26,00
+17/03/2025	
+Lam Ngoc Lai
+Electronics
+US$ 10,49
+14/03/2025	
+Pagamento recebido
+Credit card payment
+-R$ 3.711,69
+14/03/2025	
+IOF de compra internacional
+Tax on financial operations
+R$ 2,96
+13/03/2025	
+Plugins For Wp
+Electronics
+US$ 14,50
+13/03/2025	
+Pagamento recebido
+Credit card payment
+-R$ 200,00
+12/03/2025	
+Mercadolivre*5produto 3/10
+Shopping
+R$ 290,90
+12/03/2025	
+Mercadolivre*5produto 3/6
+Online shopping
+R$ 88,88
+12/03/2025	
+Asaas*Defi Education - 9/10
+Transfers
+R$ 249,48
+12/03/2025	
+Clara Luísa Costa Viana
+Transfers
+R$ 154,90
+12/03/2025	
+Drogaria Araujo 2/2
+Pharmacy
+R$ 11,80
+12/03/2025	
+Atacadao 672 2/3
+Groceries
+R$ 43,45
+12/03/2025	
+Mercadolivre*2produto 5/10
+Online shopping
+R$ 503,60
+12/03/2025	
+Drogaria Araujo 2/6
+Pharmacy
+R$ 80,99
+12/03/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 48,13
+12/03/2025	
+Mp *Buser 3/4
+Bus tickets
+R$ 74,22
+12/03/2025	
+Babita 1001 Festas 4/6
+Groceries
+R$ 52,74
+12/03/2025	
+Lojas Riachuelo 2/3
+Clothing
+R$ 16,66
+12/03/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 80,11
+04/03/2025	
+Ifd*Sm Delivery
+Food delivery
+R$ 102,80
+04/03/2025	
+Carrefour Pst 264 Pcc
+Gas stations
+R$ 100,00
+01/03/2025	
+32.534.621 Walfy Lima
+Transportation
+R$ 10,50
+01/03/2025	
+Epr Minas Gerais Spe
+Tolls and in vehicle payment
+R$ 12,70
+01/03/2025	
+Posto Batistao Limitad
+Gas stations
+R$ 217,58
+28/02/2025	
+M H A Comercio e Serv
+Services
+R$ 14,85
+28/02/2025	
+Supermercado Super Lun
+Groceries
+R$ 78,26
+27/02/2025	
+Unidadeitaupower
+Parking
+R$ 12,00
+27/02/2025	
+Lojas Riachuelo 1/3
+Clothing
+R$ 16,66
+27/02/2025	
+Ifd*Sm Delivery
+Food delivery
+R$ 69,99
+27/02/2025	
+Leitura Itau Power Sho
+Bookstore
+R$ 18,60
+25/02/2025	
+Reversão do Depósito de Confiança de IOF de "null"
+Tax on financial operations
+R$ 12,97
+25/02/2025	
+Reversão do Crédito de confiança de Pro+&Courses Lite Muse
+-
+R$ 296,19
+25/02/2025	
+Reversão do Depósito de Confiança de IOF de "null"
+Tax on financial operations
+R$ 12,97
+25/02/2025	
+Reversão do Crédito de confiança de Pro+&Courses Lite Muse
+-
+R$ 296,19
+20/02/2025	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+19/02/2025	
+Drogaria Araujo 1/2
+Pharmacy
+R$ 11,80
+18/02/2025	
+Atacadao 672 1/3
+Groceries
+R$ 43,46
+18/02/2025	
+Sam S Club Lj
+Groceries
+R$ 43,30
+18/02/2025	
+Drogaria Araujo 1/6
+Pharmacy
+R$ 81,02
+16/02/2025	
+Baiano Lanches
+Eating out
+R$ 51,50
+16/02/2025	
+Ifood *Ifood
+Groceries
+R$ 52,85
+15/02/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 80,11
+14/02/2025	
+Pagamento recebido
+Credit card payment
+-R$ 2.512,06
+12/02/2025	
+Mercadolivre*5produto 2/10
+Shopping
+R$ 290,90
+12/02/2025	
+Mercadolivre*5produto 2/6
+Online shopping
+R$ 88,88
+12/02/2025	
+Alivi Solucoes em Arre 4/4
+Transfers
+R$ 232,25
+12/02/2025	
+Asaas*Defi Education - 8/10
+Transfers
+R$ 249,48
+12/02/2025	
+Clara Luísa Costa Viana
+Transfers
+R$ 154,90
+12/02/2025	
+Mercadolivre*Tapecari 10/10
+Online shopping
+R$ 87,80
+12/02/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 15,60
+12/02/2025	
+Babita 1001 Festas 3/6
+Eating out
+R$ 52,74
+12/02/2025	
+Mercadolivre*2produto 4/10
+Online shopping
+R$ 503,60
+12/02/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 193,76
+12/02/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 42,69
+12/02/2025	
+Supermercados Bh 3/3
+Groceries
+R$ 11,96
+12/02/2025	
+Val*Fabricadolivro 6/6
+Transfers
+R$ 108,58
+12/02/2025	
+Mp *Buser 2/4
+Bus tickets
+R$ 74,22
+12/02/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 48,13
+07/02/2025	
+Uber Uber *Trip Help.U
+Taxi and ride-hailing
+R$ 13,01
+20/01/2025	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+17/01/2025	
+Vila Aymore
+Gas stations
+R$ 100,00
+14/01/2025	
+Mp *Espetinhofile
+Eating out
+R$ 51,00
+14/01/2025	
+Manos Beer Loja
+Groceries
+R$ 36,00
+13/01/2025	
+Mp *Buser 1/4
+Bus tickets
+R$ 74,22
+13/01/2025	
+Mercadolivre*5produto 1/10
+Shopping
+R$ 290,93
+13/01/2025	
+Mercadolivre*5produto 1/6
+Electronics
+R$ 88,92
+13/01/2025	
+Pagamento recebido
+Credit card payment
+-R$ 2.767,99
+12/01/2025	
+Alivi Solucoes em Arre 3/4
+Transfers
+R$ 232,25
+12/01/2025	
+Asaas*Defi Education - 7/10
+Transfers
+R$ 249,48
+12/01/2025	
+Clara Luísa Costa Viana
+Transfers
+R$ 154,90
+12/01/2025	
+Mercadolivre*Tapecari 9/10
+Online shopping
+R$ 87,80
+12/01/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 15,60
+12/01/2025	
+Mercadolivre*2produto 3/10
+Online shopping
+R$ 503,60
+12/01/2025	
+Val*Fabricadolivro 5/6
+Transfers
+R$ 108,58
+12/01/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 42,69
+12/01/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 11,96
+12/01/2025	
+Comercial Ze do Queijo 2/2
+Groceries
+R$ 50,57
+12/01/2025	
+Babita 1001 Festas 2/6
+Groceries
+R$ 52,74
+12/01/2025	
+Supermercados Bh 2/3
+Groceries
+R$ 193,76
+11/01/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 48,15
+11/01/2025	
+Crédito de "PRO+&COURSES LITE MUSE"
+Transfers
+-R$ 292,28
+11/01/2025	
+Crédito de "PRO+&COURSES LITE MUSE"
+Transfers
+-R$ 292,28
+10/01/2025	
+Posto Chefao
+Gas stations
+R$ 100,00
+09/01/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 42,70
+09/01/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 11,98
+09/01/2025	
+Comercial Ze do Queijo 1/2
+Groceries
+R$ 50,58
+09/01/2025	
+Babita 1001 Festas
+Groceries
+R$ 24,95
+09/01/2025	
+Estorno de IOF de compra internacional
+Tax on financial operations
+-R$ 9,88
+09/01/2025	
+Estorno de IOF de compra internacional
+Tax on financial operations
+-R$ 9,88
+08/01/2025	
+Supermercados Bh 1/3
+Groceries
+R$ 193,77
+08/01/2025	
+Babita 1001 Festas 1/6
+Groceries
+R$ 52,77
+08/01/2025	
+Agrofruta
+Groceries
+R$ 117,36
+08/01/2025	
+Ifd*Ifood Club
+Food delivery
+R$ 5,95
+06/01/2025	
+Ifd*Ifood Club
+Food delivery
+R$ 8,97
+02/01/2025	
+Depósito de Confiança de IOF de "null"
+Tax on financial operations
+-R$ 12,97
+02/01/2025	
+Crédito de confiança de Pro+&Courses Lite Muse
+-
+-R$ 296,19
+02/01/2025	
+Depósito de Confiança de IOF de "null"
+Tax on financial operations
+-R$ 12,97
+02/01/2025	
+Crédito de confiança de Pro+&Courses Lite Muse
+-
+-R$ 296,19
+29/12/2024	
+Amazon
+Bookstore
+R$ 629,88
+29/12/2024	
+Amazon Marketplace
+Bookstore
+R$ 232,60
+20/12/2024	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+18/12/2024	
+Uber* Trip
+Taxi and ride-hailing
+R$ 7,84
+18/12/2024	
+IOF de compra internacional
+Tax on financial operations
+R$ 12,97
+18/12/2024	
+IOF de compra internacional
+Tax on financial operations
+R$ 12,97
+17/12/2024	
+Pro+&Courses Lite Muse
+Digital services
+R$ 296,19
+17/12/2024	
+Pro+&Courses Lite Muse
+Digital services
+R$ 296,19
+17/12/2024	
+Pagamento de pix
+Transfer - PIX
+R$ 154,90
+14/12/2024	
+Ifood *Ifood
+Food delivery
+R$ 89,88
+13/12/2024	
+Pg *Ton Portelas Bar
+Services
+R$ 37,00
+13/12/2024	
+Auto Posto Padre Liber
+Gas stations
+R$ 150,00
+12/12/2024	
+Unidadeitaupower
+Parking
+R$ 12,00
+12/12/2024	
+Cea Ips 645 Ecpc
+Clothing
+R$ 45,98
+12/12/2024	
+Supermercados Bh 1/3
+Groceries
+R$ 15,62
+12/12/2024	
+Drogaria Araujo
+Pharmacy
+R$ 85,96
+12/12/2024	
+Pagamento recebido
+Credit card payment
+-R$ 2.460,58
+12/12/2024	
+Mercadolivre*2produto 2/10
+Online shopping
+R$ 503,60
+12/12/2024	
+Asaas*Defi Education - 6/10
+Transfers
+R$ 249,48
+12/12/2024	
+Mercadolivre*Tapecari 8/10
+Online shopping
+R$ 87,80
+12/12/2024	
+Val*Fabricadolivro 4/6
+Transfers
+R$ 108,58
+12/12/2024	
+Alivi Solucoes em Arre 2/4
+Vehicle maintenance
+R$ 232,25
+08/12/2024	
+Uber Uber *Trip Help.U
+Taxi and ride-hailing
+R$ 10,90
+08/12/2024	
+Ifd*Ifood Club
+Food delivery
+R$ 5,95
+07/12/2024	
+Carrefour Atacadao Con
+Gas stations
+R$ 100,00
+07/12/2024	
+Unidadeitaupower
+Parking
+R$ 12,00
+07/12/2024	
+Cea Ips 645 Ecpc
+Clothing
+R$ 55,97
+07/12/2024	
+Atacadao 672
+Groceries
+R$ 99,19
+07/12/2024	
+Drogaria Araujo
+Pharmacy
+R$ 9,28
+06/12/2024	
+Uber* Trip
+Taxi and ride-hailing
+R$ 20,94
+06/12/2024	
+Alivi Solucoes em Arre
+Vehicle maintenance
+R$ 152,00
+06/12/2024	
+Esleilimadebessas
+Parking
+R$ 19,00
+05/12/2024	
+Alivi Solucoes em Arre 1/4
+Vehicle maintenance
+R$ 232,25
+29/11/2024	
+Mercadolivre*2produto 1/10
+Shopping
+R$ 503,60
+21/11/2024	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+20/11/2024	
+Drogaria Araujo
+Pharmacy
+R$ 72,38
+19/11/2024	
+Uber Uber *Trip Help.U
+Taxi and ride-hailing
+R$ 11,55
+19/11/2024	
+Uber* Trip
+Taxi and ride-hailing
+R$ 15,27
+16/11/2024	
+Uber *Uber *Trip
+Taxi and ride-hailing
+R$ 34,91
+16/11/2024	
+Uber* Trip
+Taxi and ride-hailing
+R$ 30,94
+14/11/2024	
+Pagamento recebido
+Credit card payment
+-R$ 3.475,91
+13/11/2024	
+Facebk *Bdlgreysg2
+Digital services
+R$ 164,93
+12/11/2024	
+Asaas*Defi Education - 5/10
+Transfers
+R$ 249,48
+12/11/2024	
+Mercadolivre*Tapecari 7/10
+Online shopping
+R$ 87,80
+12/11/2024	
+Supermercados Bh 3/3
+Groceries
+R$ 40,38
+12/11/2024	
+Supermercados Bh 3/3
+Groceries
+R$ 51,34
+12/11/2024	
+Mercadolivre*3produto 5/5
+Online shopping
+R$ 169,87
+12/11/2024	
+Supermercados Bh 3/3
+Groceries
+R$ 11,36
+12/11/2024	
+Mercadolivre*Espacoca 3/3
+Online shopping
+R$ 31,41
+12/11/2024	
+Val*Fabricadolivro 3/6
+Transfers
+R$ 108,58
+12/11/2024	
+Mercadolivre*Tapetari 5/5
+Online shopping
+R$ 39,40
+08/11/2024	
+Ifood *Ifood
+Food delivery
+R$ 110,00
+08/11/2024	
+Ifd*Ifood Club
+Food delivery
+R$ 5,95
+08/11/2024	
+IOF de compra internacional
+Tax on financial operations
+R$ 3,87
+07/11/2024	
+Manychat.Com
+Digital services
+US$ 15,00
+02/11/2024	
+Uber *Uber *Trip
+Taxi and ride-hailing
+R$ 25,27
+02/11/2024	
+Uber Uber *Trip Help.U
+Taxi and ride-hailing
+R$ 22,84
+29/10/2024	
+Uber *Uber *Trip
+Taxi and ride-hailing
+R$ 6,84
+28/10/2024	
+Ifd*Outback Steakhouse
+Eating out
+R$ 179,90
+25/10/2024	
+Ifood *Ifood
+Food delivery
+R$ 177,78
+23/10/2024	
+Dm*Itacwt
+Services
+R$ 114,00
+20/10/2024	
+Sua Academia
+Wellness and fitness
+R$ 119,90
+13/10/2024	
+Facebk *Mfj57dltg2
+Digital services
+R$ 64,47
+13/10/2024	
+Facebk *Ywexvclrb2
+Digital services
+R$ 167,30
+13/10/2024	
+Facebk *3sefmcgtg2
+Digital services
+R$ 22,25
+12/10/2024	
+Cinemark Bh Shopping
+Cinema, theater and concerts
+R$ 125,00
+12/10/2024	
+Pagamento recebido
+Credit card payment
+-R$ 3.472,79
+12/10/2024	
+Airbnb Pagam*Airbnb * 6/6
+Accomodation
+R$ 154,24
+12/10/2024	
+Asaas*Defi Education - 4/10
+Transfers
+R$ 249,48
+12/10/2024	
+Mp *Growthsupplements 6/6
+Sports goods
+R$ 51,97
+12/10/2024	
+Mercadolivre*Tapecari 6/10
+Online shopping
+R$ 87,80
+12/10/2024	
+Supermercados Bh 2/3
+Groceries
+R$ 40,38
+12/10/2024	
+Supermercados Bh 2/3
+Groceries
+R$ 51,34
+12/10/2024	
+Mercadolivre*3produto 4/5
+Online shopping
+R$ 169,87
+12/10/2024	
+Supermercados Bh 2/3
+Groceries
+R$ 11,36
+12/10/2024	
+Mercadolivre*Espacoca 2/3
+Online shopping
+R$ 31,41
+12/10/2024	
+Val*Fabricadolivro 2/6
+Transfers
+R$ 108,58
+12/10/2024	
+Mercadolivre*Tapetari 4/5
+Online shopping
+R$ 39,40
+12/10/2024	
+Alexa Ramos Pires 3/3
+Transfers
+R$ 943,33
+11/10/2024	
+Facebk *Etzyjcutg2
+Digital services
+R$ 303,05
+08/10/2024	
+IOF de compra internacional
+Tax on financial operations
+R$ 3,73
+07/10/2024	
+Manychat.Com
+Digital services
+US$ 15,00
+07/10/2024	
+Facebk *Xmg9hcysg2
+Digital services
+R$ 303,47
+06/10/2024	
+Meu Prata Lj
+Groceries
+R$ 19,99
+06/10/2024	
+Pagamento recebido
+Credit card payment
+-R$ 1.200,00
+04/10/2024	
+Posto Batistao
+Gas stations
+R$ 150,00
+03/10/2024	
+Htm*Davi Emerick-Pi
+School
+R$ 6,97
+12/09/2024	
+Pagamento recebido
+Credit card payment
+-R$ 3.249,89
